@@ -1,14 +1,12 @@
-export default function Home() {
-  // console.log('test')
+import Banner from "@/components/banner";
+import Welcome from "@/components/Welcome";
 
-  const randomName = (name2: any) => {
-    const name = "Ali";
-    return <span> {name} </span>;
-  };
+export default function Home() {
+
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <div>first page</div>
-      {randomName(1)}
+    <div className="flex flex-col items-center justify-center h-screen">
+      <Banner/>
+      <Welcome/>
     </div>
   );
 }
