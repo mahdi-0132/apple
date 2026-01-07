@@ -1,9 +1,17 @@
-import React from 'react'
+import ProductDetail from '@/modules/products/components/ProductDetails';
+import { DATA } from '@/modules/products/mock/product';
+import React from 'react';
 
-function page() {
-  return (
-    <div>page</div>
-  )
+async function page({ params } : {params : Promise<{id : string}>}) {
+    const data = await params
+    console.log(data)
+    const product = DATA[0]
+  return(
+   <div>
+          <ProductDetail  {...product}/>
+   </div>
+)   
 }
+ 
 
-export default page
+export default page;
